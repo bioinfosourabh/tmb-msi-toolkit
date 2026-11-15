@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the tools that produced its inputs (variant caller, annotator, MSIsensor)."
+title: "tmb-msi-toolkit: TMB and MSI reporting for Mutect2 panel data"
+version: 0.2.0
+date-released: 2026-11-15
+license: MIT
+repository-code: "https://github.com/bioinfosourabh/tmb-msi-toolkit"
+authors:
+  - family-names: Kumar
+    given-names: Sourabh
+    email: bioinfosourabh@gmail.com
+    orcid: "https://orcid.org/0009-0009-5840-9830"
+    website: "https://bioinfosourabh.netlify.app"
+keywords:
+  - tumour mutational burden
+  - microsatellite instability
+  - somatic variants
+  - cancer genomics

@@ -1,0 +1,11 @@
+step	description	removed	failing_rule	remaining
+input	alleles in table	0	0	83
+filter	FILTER not PASS	14	14	69
+territory	outside callable territory	10	10	59
+coding	non-coding / synonymous not counted	4	10	55
+vaf	VAF below minimum	5	5	50
+dp	depth below minimum	4	4	46
+alt	alt reads below minimum	0	0	46
+population	population AF / germline-like VAF in population DB	14	14	32
+artefact	artefact hint (low mappability, inverted repeat)	4	4	28
+cosmic	COSMIC sample count at or above exclusion threshold	0	0	28

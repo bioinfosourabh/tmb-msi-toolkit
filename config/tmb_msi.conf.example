@@ -1,0 +1,48 @@
+# tmb-msi configuration (KEY=VALUE; read by the tmb-msi CLI and sourced by the bin/ scripts).
+# Copy, edit and pass with --config (CLI) or as the last argument of the bin/ scripts.
+
+# -- paths (site-specific)
+ref="/path/to/Homo_sapiens_assembly38.fasta"
+panel_bed="/path/to/panel.hg38.merged.bed"        # capture targets
+tmb_base_bed="/path/to/panel_cds.hg38.bed"        # panel ∩ coding sequence (e.g. refGene CDS)
+
+# -- coverage settings used for the TMB territory
+cov_mapq=20
+cov_flag=1796
+threads_mosdepth=4
+
+# -- Mutect2 filters treated as technical artefacts (dropped from the clinical view only;
+#    germline / panel_of_normals / normal_artifact / clustered_events / haplotype /
+#    multiallelic / contamination are NOT artefacts here)
+artefact_filters="weak_evidence,strand_bias,strict_strand,orientation,base_qual,map_qual,slippage,position,fragment,n_ratio,duplicate,possible_numt"
+hotspot_rescue=10             # COSMIC sample count that keeps an artefact-flagged call in the clinical view (0 = off)
+clustered_min_vaf=0.10        # clustered_events calls below this VAF get an artefact hint
+concordant_max_vaf=0.30       # concordant-VAF cluster rule: calls below this VAF ...
+concordant_delta=0.03         # ... with a neighbour within 50 bp at a VAF within this
+min_alt_mmq=50                # alt-read median MAPQ (Mutect2 MMQ) below this -> "Low mappability" hint (not in TMB)
+exclude_genes='^(HLA-|KIR[0-9]|MUC[0-9]|OR[0-9])'   # left out of the clinical view only; '' = keep all
+report_min_vaf=0.05
+report_min_alt=5
+
+# -- TMB
+tmb_min_vaf=0.05
+tmb_min_dp=100                # also defines the callable territory (bases with read depth >= this)
+tmb_min_alt=5
+tmb_max_pop_af=0.001          # max over gnomAD 4.1 (incl. grpmax, SAS) + Regeneron ME (incl. Indian)
+tmb_count_synonymous=1        # 1 = count synonymous (FoundationOne style), 0 = non-synonymous only
+tmb_cosmic_exclude=0          # >0 = exclude variants with COSMIC sample count >= N (TSO500 style: 50)
+tmb_high_cutoff=10            # mut/Mb
+tmb_germline_vaf_low=0.35     # in a population database AND VAF in [low, high] or >= hom -> not counted
+tmb_germline_vaf_high=0.65
+tmb_germline_vaf_hom=0.85
+
+# -- MSI
+#    msisensor-pro (recommended): set msi_baseline to the *_baseline file built from
+#    10-20 normals of THIS panel (bin/build_msi_baseline.sh).
+#    Otherwise MSIsensor2 tumour-only with its pre-trained hg38 models.
+msi_baseline=""
+msi_models="/path/to/msisensor2/models_hg38"
+msi_bed="$panel_bed"          # msisensor2 -e region file; leave empty if your msisensor2 build has no -e
+msi_threads=4
+msi_cutoff=""                 # % unstable sites; empty = 10 (msisensor-pro) / 20 (msisensor2). Calibrate on known MSI-H/MSS.
+msi_min_sites=50              # fewer evaluable sites -> "Indeterminate"

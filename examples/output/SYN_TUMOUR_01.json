@@ -1,0 +1,137 @@
+{
+  "sample": "SYN_TUMOUR_01",
+  "tool": "tmb-msi-toolkit",
+  "version": "0.2.0",
+  "tmb": {
+    "sample": "SYN_TUMOUR_01",
+    "TMB_mut_per_Mb": 23.31,
+    "TMB_status": "High",
+    "counted_variants": 28,
+    "counted_SNV": 26,
+    "counted_MNV": 0,
+    "counted_indel": 2,
+    "callable_Mb": 1.2012,
+    "min_VAF": 0.05,
+    "min_DP": 100.0,
+    "min_alt_reads": 5.0,
+    "max_population_AF": 0.001,
+    "synonymous_counted": "Yes",
+    "cosmic_exclude_count": "off",
+    "high_cutoff": 10.0
+  },
+  "tmb_funnel": [
+    {
+      "step": "input",
+      "description": "alleles in table",
+      "removed": 0,
+      "failing_rule": 0,
+      "remaining": 83
+    },
+    {
+      "step": "filter",
+      "description": "FILTER not PASS",
+      "removed": 14,
+      "failing_rule": 14,
+      "remaining": 69
+    },
+    {
+      "step": "territory",
+      "description": "outside callable territory",
+      "removed": 10,
+      "failing_rule": 10,
+      "remaining": 59
+    },
+    {
+      "step": "coding",
+      "description": "non-coding / synonymous not counted",
+      "removed": 4,
+      "failing_rule": 10,
+      "remaining": 55
+    },
+    {
+      "step": "vaf",
+      "description": "VAF below minimum",
+      "removed": 5,
+      "failing_rule": 5,
+      "remaining": 50
+    },
+    {
+      "step": "dp",
+      "description": "depth below minimum",
+      "removed": 4,
+      "failing_rule": 4,
+      "remaining": 46
+    },
+    {
+      "step": "alt",
+      "description": "alt reads below minimum",
+      "removed": 0,
+      "failing_rule": 0,
+      "remaining": 46
+    },
+    {
+      "step": "population",
+      "description": "population AF / germline-like VAF in population DB",
+      "removed": 14,
+      "failing_rule": 14,
+      "remaining": 32
+    },
+    {
+      "step": "artefact",
+      "description": "artefact hint (low mappability, inverted repeat)",
+      "removed": 4,
+      "failing_rule": 4,
+      "remaining": 28
+    },
+    {
+      "step": "cosmic",
+      "description": "COSMIC sample count at or above exclusion threshold",
+      "removed": 0,
+      "failing_rule": 0,
+      "remaining": 28
+    }
+  ],
+  "msi": {
+    "sample": "SYN_TUMOUR_01",
+    "tool": "msisensor-pro",
+    "total_sites": "286",
+    "unstable_sites": "9",
+    "score_pct": "3.15",
+    "cutoff_pct": "10",
+    "status": "MSS"
+  },
+  "settings": {
+    "tmb_min_vaf": "0.05",
+    "tmb_min_dp": "100",
+    "tmb_min_alt": "5",
+    "tmb_max_pop_af": "0.001",
+    "tmb_count_synonymous": "1",
+    "tmb_cosmic_exclude": "0",
+    "tmb_high_cutoff": "10",
+    "tmb_germline_vaf_low": "0.35",
+    "tmb_germline_vaf_high": "0.65",
+    "tmb_germline_vaf_hom": "0.85",
+    "artefact_filters": "weak_evidence,strand_bias,strict_strand,orientation,base_qual,map_qual,slippage,position,fragment,n_ratio,duplicate,possible_numt",
+    "hotspot_rescue": "10",
+    "clustered_min_vaf": "0.10",
+    "concordant_max_vaf": "0.30",
+    "concordant_delta": "0.03",
+    "min_alt_mmq": "50",
+    "exclude_genes": "^(HLA-|KIR[0-9]|MUC[0-9]|OR[0-9])",
+    "report_min_vaf": "0.05",
+    "report_min_alt": "5",
+    "msi_cutoff": "",
+    "msi_min_sites": "50",
+    "ref": "/path/to/Homo_sapiens_assembly38.fasta",
+    "panel_bed": "/path/to/panel.hg38.merged.bed",
+    "tmb_base_bed": "/path/to/panel_cds.hg38.bed",
+    "cov_mapq": "20",
+    "cov_flag": "1796",
+    "threads_mosdepth": "4",
+    "msi_baseline": "",
+    "msi_models": "/path/to/msisensor2/models_hg38",
+    "msi_bed": "$panel_bed",
+    "msi_threads": "4"
+  },
+  "notice": "Research use only; not a validated clinical device."
+}

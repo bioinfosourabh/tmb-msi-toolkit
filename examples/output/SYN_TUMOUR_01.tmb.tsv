@@ -1,0 +1,2 @@
+sample	TMB_mut_per_Mb	TMB_status	counted_variants	counted_SNV	counted_MNV	counted_indel	callable_Mb	min_VAF	min_DP	min_alt_reads	max_population_AF	synonymous_counted	cosmic_exclude_count	high_cutoff
+SYN_TUMOUR_01	23.31	High	28	26	0	2	1.2012	0.05	100.0	5.0	0.001	Yes	off	10.0

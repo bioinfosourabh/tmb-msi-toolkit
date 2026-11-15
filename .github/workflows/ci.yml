@@ -1,0 +1,34 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[test]"
+      - name: Shell lint
+        run: shellcheck bin/*.sh
+      - name: Run tests
+        run: pytest -v
+      - name: Run bundled example
+        run: |
+          tmb-msi report --vcf examples/data/SYN_TUMOUR_01.vep.vcf \
+            --tmb-bed examples/data/panel_cds.callable.bed \
+            --msi-raw examples/data/SYN_TUMOUR_01.msisensor_pro.txt --msi-tool msisensor-pro \
+            --config config/tmb_msi.conf.example --out-prefix /tmp/example/SYN_TUMOUR_01
+          diff <(cut -f1-8 /tmp/example/SYN_TUMOUR_01.tmb.tsv) <(cut -f1-8 examples/output/SYN_TUMOUR_01.tmb.tsv)

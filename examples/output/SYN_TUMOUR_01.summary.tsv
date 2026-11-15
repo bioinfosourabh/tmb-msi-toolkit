@@ -1,0 +1,19 @@
+field	value
+Sample	SYN_TUMOUR_01
+Analysis	Somatic (Mutect2); germline calls retained, FILTER reported
+Variants in report (alleles, after splitting)	83
+Variants in filtered clinical view	41
+TMB (mutations/Mb)	23.31
+TMB status	High (High >= 10 mut/Mb)
+TMB counted variants (SNV / MNV / indel)	28 (26 / 0 / 2)
+TMB callable territory (Mb)	1.2012
+TMB criteria	PASS; coding incl. synonymous; VAF>=0.05; DP>=100; alt reads>=5; population max AF<0.001; COSMIC exclusion: off
+MSI tool	msisensor-pro
+MSI score (% unstable sites)	3.15
+MSI sites evaluated / unstable	286 / 9
+MSI cutoff (%)	10
+MSI status	MSS
+Mutect2 filter counts (an allele can carry several)	PASS=69, weak_evidence=6, germline=3, strand_bias=3, clustered_events=1, slippage=1
+Origin hint counts	Undetermined (possible somatic)=51, Undetermined (VAF germline-compatible)=15, Likely germline (population AF >= 1%)=9, Likely germline (Mutect2 germline filter)=3, Possible germline (VAF germline-compatible, in population DB)=3, Possible germline (population AF >= 0.1%)=2
+Clinical view drops artefact filters	weak_evidence,strand_bias,strict_strand,orientation,base_qual,map_qual,slippage,position,fragment,n_ratio,duplicate,possible_numt
+Notice	Research use only; not a validated clinical device.

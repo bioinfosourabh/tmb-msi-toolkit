@@ -1,0 +1,43 @@
+##fileformat=VCFv4.2
+##FILTER=<ID=PASS,Description="All filters passed">
+##FILTER=<ID=weak_evidence,Description="Mutation does not meet likelihood threshold">
+##FILTER=<ID=strand_bias,Description="Evidence for alt allele comes from one read direction only">
+##FILTER=<ID=clustered_events,Description="Clustered events observed in the tumor">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description="Allelic depths for the ref and alt alleles">
+##FORMAT=<ID=AF,Number=A,Type=Float,Description="Allele fractions of alternate alleles in the tumor">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Approximate read depth">
+##INFO=<ID=AS_FilterStatus,Number=A,Type=String,Description="Filter status for each allele, as assessed by ApplyVQSR. Note that the VCF filter field will reflect the most lenient/sensitive status across all alleles.">
+##INFO=<ID=MMQ,Number=R,Type=Integer,Description="median mapping quality">
+##INFO=<ID=COSMIC_SAMPLE_COUNT,Number=A,Type=Integer,Description="COSMIC sample count (synthetic)">
+##INFO=<ID=CLNSIG,Number=.,Type=String,Description="ClinVar clinical significance (synthetic)">
+##source=Mutect2 (synthetic test fixture)
+##reference=GRCh38
+##contig=<ID=chr1,length=248956422>
+##contig=<ID=chr2,length=242193529>
+##contig=<ID=chr7,length=159345973>
+##INFO=<ID=CSQ,Number=.,Type=String,Description="Consequence annotations from Ensembl VEP. Format: Allele|Consequence|IMPACT|SYMBOL|Feature|BIOTYPE|CANONICAL|PICK|gnomad41_exome_AF|gnomad41_genome_AF|RegeneronME_IND_AF">
+##tumor_sample=TUMOUR
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	TUMOUR
+chr1	1000100	v01	C	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENEA|ENST0001|protein_coding|YES|1|||,T|intron_variant|MODIFIER|GENEA|ENST0002|protein_coding|||||	GT:AD:AF:DP	0/1:60,40:0.400:100
+chr1	1000200	v02	G	A	.	weak_evidence	AS_FilterStatus=weak_evidence;MMQ=60,60;COSMIC_SAMPLE_COUNT=15;CSQ=A|missense_variant|MODERATE|GENEA|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:70,30:0.300:100
+chr1	1500000	v03	A	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENEB|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:50,50:0.500:100
+chr1	1000300	v04	C	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|missense_variant|MODERATE|GENEA|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:50,10:0.167:60
+chr1	1000400	v05	G	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENEA|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:66,4:0.057:70
+chr1	1000500	v06	A	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENEA|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:192,8:0.040:200
+chr1	2000100	v07	C	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENED|ENST0001|protein_coding|YES|1|0.02|0.018|	GT:AD:AF:DP	0/1:80,20:0.200:100
+chr1	2000200	v08	G	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENED|ENST0001|protein_coding|YES|1|2e-05||0.003	GT:AD:AF:DP	0/1:80,20:0.200:100
+chr1	2000300	v09	T	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENED|ENST0001|protein_coding|YES|1|1e-05||	GT:AD:AF:DP	0/1:50,50:0.500:100
+chr1	2000400	v10	C	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|synonymous_variant|MODERATE|GENED|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:70,30:0.300:100
+chr2	500100	v11	G	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|intron_variant|MODERATE|GENEE|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:70,30:0.300:100
+chr2	500150	v12	G	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|splice_donor_variant|MODERATE|GENEE|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:70,30:0.300:100
+chr2	500200	v13	CTT	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=-|frameshift_variant|MODERATE|GENEE|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:70,30:0.300:100
+chr2	500300	v14	G	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,35;CSQ=A|missense_variant|MODERATE|GENEE|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:70,30:0.300:100
+chr2	500400	v15	C	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;COSMIC_SAMPLE_COUNT=120;CLNSIG=Pathogenic;CSQ=T|stop_gained|MODERATE|GENEE|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:60,40:0.400:100
+chr7	140000200	v16	T	A,G	.	PASS	AS_FilterStatus=SITE|strand_bias;MMQ=60,60,60;CSQ=A|missense_variant|MODERATE|GENEF|ENST0001|protein_coding|YES|1|||,G|synonymous_variant|MODERATE|GENEF|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:50,30,20:0.300,0.200:100
+chr7	140000300	v17	A	AGGC	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=GGC|inframe_insertion|MODERATE|GENEF|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:60,40:0.400:100
+chr7	140000400	v18	AT	GC	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=GC|missense_variant|MODERATE|GENEF|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:70,30:0.300:100
+chr7	140000500	v19	C	T	.	clustered_events	AS_FilterStatus=clustered_events;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENEF|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:94,6:0.060:100
+chr7	140000530	v20	G	A	.	clustered_events	AS_FilterStatus=clustered_events;MMQ=60,60;CSQ=A|missense_variant|MODERATE|GENEF|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:88,12:0.120:100
+chr7	140000560	v21	G	T	.	clustered_events	AS_FilterStatus=clustered_events;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENEF|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:87,13:0.130:100
+chr1	1250000	v22	CA	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=-|frameshift_variant|MODERATE|GENEA|ENST0001|protein_coding|YES|1|||	GT:AD:AF:DP	0/1:70,30:0.300:100

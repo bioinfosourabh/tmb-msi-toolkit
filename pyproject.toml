@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tmb-msi-toolkit"
+version = "0.2.0"
+description = "TMB and MSI reporting for Mutect2 panel data: callable-territory TMB with germline and artefact rules, MSIsensor-pro / MSIsensor2 classification"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Sourabh Kumar", email = "bioinfosourabh@gmail.com" }]
+requires-python = ">=3.9"
+dependencies = ["pandas>=1.3"]
+keywords = ["bioinformatics", "cancer genomics", "tumour mutational burden", "microsatellite instability", "VCF"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Intended Audience :: Science/Research",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/bioinfosourabh/tmb-msi-toolkit"
+
+[project.scripts]
+tmb-msi = "tmb_msi.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

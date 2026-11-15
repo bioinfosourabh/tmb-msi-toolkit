@@ -1,0 +1,84 @@
+CHROM	POS	REF	ALT	Gene	Consequence	ExonicFunc.refGeneWithVer	Mutect2_Effective_Filter	AD_REF	AD_ALT	SAMPLE_DP	VAF_num	Population_Max_AF	COSMIC_Sample_Count	Artefact_Hint	Origin_Hint	TMB_Counted	TMB_Exclusion_Reason
+chr1	1428996	C	G	GENE002	synonymous_variant		PASS	395	5	400	0.0125			.	Undetermined (possible somatic)	No	VAF<0.05
+chr1	3733863	C	G	GENE011	synonymous_variant		weak_evidence	245	199	444	0.4482			.	Undetermined (VAF germline-compatible)	No	FILTER=weak_evidence
+chr2	1405603	A	G	GENE019	intron_variant		PASS	289	40	329	0.1216			.	Undetermined (possible somatic)	No	outside panel CDS with depth>=100; non-coding
+chr2	1616130	C	G	GENE020	synonymous_variant		germline	79	127	206	0.6165			.	Likely germline (Mutect2 germline filter)	No	FILTER=germline
+chr3	1402092	T	G	GENE038	missense_variant		PASS	139	159	298	0.5336			.	Undetermined (VAF germline-compatible)	No	outside panel CDS with depth>=100
+chr3	2753264	A	C	GENE044	missense_variant		PASS	265	216	481	0.4491			.	Undetermined (VAF germline-compatible)	Yes	.
+chr3	3794923	C	A	GENE048	3_prime_UTR_variant		PASS	252	42	294	0.1429			.	Undetermined (possible somatic)	No	outside panel CDS with depth>=100; non-coding
+chr3	4671676	A	C	GENE051	missense_variant		PASS	397	25	422	0.05924			.	Undetermined (possible somatic)	Yes	.
+chr3	5367357	A	G	GENE053	missense_variant		PASS	278	290	568	0.5106	0.21		.	Likely germline (population AF >= 1%)	No	population AF>=0.001
+chr4	2330689	G	T	GENE060	missense_variant		PASS	42	11	53	0.2075			.	Undetermined (possible somatic)	No	DP<100
+chr4	3150433	C	T	GENE063	missense_variant		PASS	127	31	158	0.1962			.	Undetermined (possible somatic)	Yes	.
+chr4	4048974	G	T	GENE066	3_prime_UTR_variant		PASS	247	109	356	0.3062			.	Undetermined (possible somatic)	No	outside panel CDS with depth>=100; non-coding
+chr4	5500214	C	G	GENE071	stop_gained		PASS	219	134	353	0.3796			.	Undetermined (VAF germline-compatible)	Yes	.
+chr5	2363486	TAAT	T	GENE077	inframe_deletion		PASS	391	9	400	0.0225			.	Undetermined (possible somatic)	No	VAF<0.05
+chr5	3092348	A	G	GENE080	missense_variant		PASS	116	7	123	0.05691			.	Undetermined (possible somatic)	Yes	.
+chr5	5098307	G	C	GENE087	missense_variant		PASS	299	218	517	0.4217	0.08		.	Likely germline (population AF >= 1%)	No	population AF>=0.001
+chr5	5099235	A	T	GENE087	missense_variant		PASS	106	50	156	0.3205			.	Undetermined (possible somatic)	Yes	.
+chr5	5100981	G	A	GENE087	missense_variant		weak_evidence	317	185	502	0.3685			.	Undetermined (VAF germline-compatible)	No	FILTER=weak_evidence
+chr5	5770525	C	G	GENE089	synonymous_variant		PASS	113	22	135	0.163			.	Undetermined (possible somatic)	Yes	.
+chr6	4390104	A	G	GENE104	missense_variant		PASS	156	67	223	0.3004		180	.	Undetermined (possible somatic)	Yes	.
+chr7	3231073	G	T	GENE116	synonymous_variant		clustered_events	425	120	545	0.2202			.	Undetermined (possible somatic)	No	FILTER=clustered_events
+chr7	3246235	T	G	GENE116	missense_variant		PASS	555	36	591	0.06091			.	Undetermined (possible somatic)	No	outside panel CDS with depth>=100
+chr7	3913876	T	C	GENE120	missense_variant		PASS	66	71	137	0.5182	0.08		.	Likely germline (population AF >= 1%)	No	population AF>=0.001
+chr7	5227142	CC	C	GENE125	frameshift_variant		weak_evidence	289	84	373	0.2252			.	Undetermined (possible somatic)	No	FILTER=weak_evidence
+chr8	2092682	T	C	GENE130	missense_variant		PASS	243	178	421	0.4228			.	Undetermined (VAF germline-compatible)	No	outside panel CDS with depth>=100
+chr8	2340366	C	G	GENE131	missense_variant		PASS	85	90	175	0.5143	0.004		.	Possible germline (population AF >= 0.1%)	No	population AF>=0.001
+chr8	2615191	C	T	GENE132	synonymous_variant		PASS	155	62	217	0.2857			.	Undetermined (possible somatic)	Yes	.
+chr8	3433752	A	C	GENE136	missense_variant		PASS	222	205	427	0.4801	0.023		.	Likely germline (population AF >= 1%)	No	population AF>=0.001
+chr8	4001226	T	A	GENE138	synonymous_variant		PASS	300	64	364	0.1758			.	Undetermined (possible somatic)	Yes	.
+chr9	5026108	C	T	GENE161	missense_variant		PASS	170	44	214	0.2056			.	Undetermined (possible somatic)	Yes	.
+chr10	2077485	T	C	GENE167	stop_gained		strand_bias	243	101	344	0.2936			.	Undetermined (possible somatic)	No	FILTER=strand_bias
+chr10	2854525	T	A	GENE172	missense_variant		PASS	157	127	284	0.4472			.	Undetermined (VAF germline-compatible)	Yes	.
+chr10	4548685	T	A	GENE180	missense_variant		PASS	164	175	339	0.5162	0.21		.	Likely germline (population AF >= 1%)	No	population AF>=0.001
+chr10	4550458	A	G	GENE180	missense_variant		PASS	163	168	331	0.5076	1e-05		.	Possible germline (VAF germline-compatible, in population DB)	No	germline-like VAF and present in population database
+chr11	1290035	T	A	GENE181	missense_variant		PASS	229	15	244	0.06148			.	Undetermined (possible somatic)	Yes	.
+chr11	2692354	C	T	GENE185	3_prime_UTR_variant		PASS	95	171	266	0.6429			.	Undetermined (VAF germline-compatible)	No	outside panel CDS with depth>=100; non-coding
+chr11	4083086	T	G	GENE191	missense_variant		PASS	231	105	336	0.3125			.	Undetermined (possible somatic)	Yes	.
+chr11	4084200	T	G	GENE191	missense_variant		PASS	140	146	286	0.5105	1e-05		.	Possible germline (VAF germline-compatible, in population DB)	No	germline-like VAF and present in population database
+chr12	1578265	C	A	GENE201	synonymous_variant		PASS	336	94	430	0.2186			.	Undetermined (possible somatic)	Yes	.
+chr12	2064497	G	T	GENE203	synonymous_variant		germline	298	97	395	0.2456			.	Likely germline (Mutect2 germline filter)	No	FILTER=germline
+chr12	3142111	T	G	GENE208	missense_variant		PASS	84	90	174	0.5172	0.023		.	Likely germline (population AF >= 1%)	No	population AF>=0.001
+chr12	4333567	C	A	GENE213	splice_region_variant&intron_variant		PASS	124	22	146	0.1507			.	Undetermined (possible somatic)	No	non-coding
+chr12	4648289	A	C	GENE215	missense_variant		PASS	375	151	526	0.2871			Low mappability (alt-read median MAPQ 34 < 50; paralog/pseudogene)	Undetermined (possible somatic)	No	low mappability
+chr13	1334328	A	G	GENE217	missense_variant		PASS	385	15	400	0.0375			.	Undetermined (possible somatic)	No	VAF<0.05
+chr13	2038660	C	CG	GENE220	frameshift_variant		PASS	350	167	517	0.323			.	Undetermined (possible somatic)	Yes	.
+chr13	2435838	G	T	GENE222	missense_variant		PASS	236	15	251	0.05976			Low mappability (alt-read median MAPQ 41 < 50; paralog/pseudogene)	Undetermined (possible somatic)	No	low mappability
+chr13	5736523	T	C	GENE233	missense_variant		PASS	277	168	445	0.3775			.	Undetermined (VAF germline-compatible)	No	outside panel CDS with depth>=100
+chr14	2341059	A	T	GENE239	missense_variant		PASS	145	125	270	0.463			Low mappability (alt-read median MAPQ 34 < 50; paralog/pseudogene)	Undetermined (VAF germline-compatible)	No	low mappability
+chr14	3116078	C	T	GENE242	missense_variant		PASS	330	115	445	0.2584			.	Undetermined (possible somatic)	Yes	.
+chr14	4737572	C	G	GENE248	missense_variant		PASS	455	38	493	0.07708			.	Undetermined (possible somatic)	Yes	.
+chr14	4792412	G	A	GENE249	missense_variant		PASS	392	8	400	0.02			.	Undetermined (possible somatic)	No	VAF<0.05
+chr14	5388517	G	A	GENE251	splice_donor_variant		PASS	306	77	383	0.201			.	Undetermined (possible somatic)	No	non-coding
+chr14	5775745	C	G	GENE252	missense_variant		PASS	63	16	79	0.2025			.	Undetermined (possible somatic)	No	DP<100
+chr15	3805230	A	C	GENE263	missense_variant		PASS	42	10	52	0.1923			.	Undetermined (possible somatic)	No	DP<100
+chr15	4039339	G	C	GENE265	missense_variant		PASS	64	16	80	0.2			.	Undetermined (possible somatic)	No	DP<100
+chr15	4638285	T	G	GENE267	missense_variant		PASS	392	25	417	0.05995			.	Undetermined (possible somatic)	Yes	.
+chr15	4853539	G	T	GENE268	missense_variant		PASS	240	53	293	0.1809			.	Undetermined (possible somatic)	Yes	.
+chr15	5370147	G	A	GENE270	missense_variant		PASS	251	231	482	0.4793	0.08		.	Likely germline (population AF >= 1%)	No	population AF>=0.001
+chr16	4282728	T	G	GENE282	missense_variant		PASS	247	195	442	0.4412			.	Undetermined (VAF germline-compatible)	Yes	.
+chr16	5418277	A	G	GENE287	synonymous_variant		PASS	293	66	359	0.1838			.	Undetermined (possible somatic)	Yes	.
+chr17	1846555	G	C	GENE292	missense_variant		PASS	257	239	496	0.4819	1e-05		.	Possible germline (VAF germline-compatible, in population DB)	No	germline-like VAF and present in population database
+chr17	2454086	G	C	GENE296	missense_variant		PASS	268	291	559	0.5206	0.004		.	Possible germline (population AF >= 0.1%)	No	population AF>=0.001
+chr17	4482804	A	T	GENE305	missense_variant		PASS	151	141	292	0.4829	0.011		.	Likely germline (population AF >= 1%)	No	population AF>=0.001
+chr17	4482958	C	G	GENE305	synonymous_variant		weak_evidence	350	152	502	0.3028			.	Undetermined (possible somatic)	No	FILTER=weak_evidence
+chr18	3798902	A	T	GENE317	missense_variant		PASS	233	200	433	0.4619			Low mappability (alt-read median MAPQ 46 < 50; paralog/pseudogene)	Undetermined (VAF germline-compatible)	No	low mappability
+chr18	4282159	C	T	GENE319	missense_variant		PASS	153	69	222	0.3108			.	Undetermined (possible somatic)	Yes	.
+chr18	4283680	CG	C	GENE319	frameshift_variant		slippage	259	303	562	0.5391			.	Undetermined (VAF germline-compatible)	No	FILTER=slippage
+chr18	4712625	C	T	GENE322	missense_variant		PASS	391	9	400	0.0225			.	Undetermined (possible somatic)	No	VAF<0.05
+chr19	1532503	G	T	GENE326	synonymous_variant		germline	82	56	138	0.4058			.	Likely germline (Mutect2 germline filter)	No	FILTER=germline
+chr19	3037256	T	G	GENE331	splice_region_variant&intron_variant		PASS	96	35	131	0.2672			.	Undetermined (possible somatic)	No	non-coding
+chr19	3868235	A	C	GENE334	missense_variant		PASS	414	39	453	0.08609			.	Undetermined (possible somatic)	Yes	.
+chr19	4550158	A	G	GENE337	stop_gained		PASS	387	137	524	0.2615			.	Undetermined (possible somatic)	Yes	.
+chr20	1405905	G	A	GENE344	missense_variant		weak_evidence	455	45	500	0.09			.	Undetermined (possible somatic)	No	FILTER=weak_evidence
+chr20	3526522	A	C	GENE354	3_prime_UTR_variant		PASS	177	181	358	0.5056			.	Undetermined (VAF germline-compatible)	No	outside panel CDS with depth>=100; non-coding
+chr20	3581293	C	A	GENE355	missense_variant		PASS	428	46	474	0.09705			.	Undetermined (possible somatic)	Yes	.
+chr20	4701953	G	C	GENE360	missense_variant		PASS	116	50	166	0.3012		180	.	Undetermined (possible somatic)	Yes	.
+chr21	1665863	G	A	GENE365	missense_variant		strand_bias	488	41	529	0.0775			.	Undetermined (possible somatic)	No	FILTER=strand_bias
+chr21	1880125	C	T	GENE366	synonymous_variant		weak_evidence	235	126	361	0.349			.	Undetermined (possible somatic)	No	FILTER=weak_evidence
+chr21	1892840	G	A	GENE366	intron_variant		PASS	229	23	252	0.09127			.	Undetermined (possible somatic)	No	outside panel CDS with depth>=100; non-coding
+chr22	1303179	G	A	GENE379	missense_variant		strand_bias	105	67	172	0.3895			.	Undetermined (VAF germline-compatible)	No	FILTER=strand_bias
+chr22	1303302	TCCA	T	GENE379	inframe_deletion		PASS	474	33	507	0.06509			.	Undetermined (possible somatic)	Yes	.
+chr22	3581750	T	G	GENE389	splice_region_variant&intron_variant		PASS	34	140	174	0.8046			.	Undetermined (possible somatic)	No	non-coding
+chr22	5205292	G	T	GENE396	missense_variant		PASS	133	145	278	0.5216	0.011		.	Likely germline (population AF >= 1%)	No	population AF>=0.001

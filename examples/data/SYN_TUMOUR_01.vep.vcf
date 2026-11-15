@@ -1,0 +1,95 @@
+##fileformat=VCFv4.2
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description="Allelic depths for the ref and alt alleles">
+##FORMAT=<ID=AF,Number=A,Type=Float,Description="Allele fractions of alternate alleles in the tumor">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Approximate read depth">
+##INFO=<ID=AS_FilterStatus,Number=A,Type=String,Description="Filter status for each allele">
+##INFO=<ID=MMQ,Number=R,Type=Integer,Description="median mapping quality">
+##INFO=<ID=COSMIC_SAMPLE_COUNT,Number=A,Type=Integer,Description="COSMIC sample count (synthetic)">
+##INFO=<ID=CSQ,Number=.,Type=String,Description="Consequence annotations from Ensembl VEP. Format: Allele|Consequence|IMPACT|SYMBOL|Feature|BIOTYPE|CANONICAL|gnomad41_exome_AF|gnomad41_exome_AF_grpmax|gnomad41_genome_AF|RegeneronME_IND_AF">
+##source=synthetic example (Mutect2-style, tumour-only)
+##tumor_sample=SYN_TUMOUR_01
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SYN_TUMOUR_01
+chr1	1428996	.	C	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|synonymous_variant|MODERATE|GENE002|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:395,5:0.013:400
+chr1	3733863	.	C	G	.	weak_evidence	AS_FilterStatus=weak_evidence;MMQ=60,60;CSQ=G|synonymous_variant|MODERATE|GENE011|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:245,199:0.448:444
+chr2	1405603	.	A	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|intron_variant|MODERATE|GENE019|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:289,40:0.122:329
+chr2	1616130	.	C	G	.	germline	AS_FilterStatus=germline;MMQ=60,60;CSQ=G|synonymous_variant|MODERATE|GENE020|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:79,127:0.617:206
+chr3	1402092	.	T	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE038|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:139,159:0.534:298
+chr3	2753264	.	A	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENE044|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:265,216:0.449:481
+chr3	3794923	.	C	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|3_prime_UTR_variant|MODERATE|GENE048|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:252,42:0.143:294
+chr3	4671676	.	A	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENE051|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:397,25:0.059:422
+chr3	5367357	.	A	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE053|ENST0001|protein_coding|YES|0.21|0.21|0.21|	GT:AD:AF:DP	0/1:278,290:0.511:568
+chr4	2330689	.	G	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENE060|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:42,11:0.208:53
+chr4	3150433	.	C	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENE063|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:127,31:0.196:158
+chr4	4048974	.	G	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|3_prime_UTR_variant|MODERATE|GENE066|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:247,109:0.306:356
+chr4	5500214	.	C	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|stop_gained|MODERATE|GENE071|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:219,134:0.380:353
+chr5	2363486	.	TAAT	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=-|inframe_deletion|MODERATE|GENE077|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:391,9:0.022:400
+chr5	3092348	.	A	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE080|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:116,7:0.057:123
+chr5	5098307	.	G	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENE087|ENST0001|protein_coding|YES|0.08|0.08|0.08|	GT:AD:AF:DP	0/1:299,218:0.422:517
+chr5	5099235	.	A	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENE087|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:106,50:0.321:156
+chr5	5100981	.	G	A	.	weak_evidence	AS_FilterStatus=weak_evidence;MMQ=60,60;CSQ=A|missense_variant|MODERATE|GENE087|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:317,185:0.369:502
+chr5	5770525	.	C	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|synonymous_variant|MODERATE|GENE089|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:113,22:0.163:135
+chr6	4390104	.	A	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;COSMIC_SAMPLE_COUNT=180;CSQ=G|missense_variant|MODERATE|GENE104|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:156,67:0.300:223
+chr7	3231073	.	G	T	.	clustered_events	AS_FilterStatus=clustered_events;MMQ=60,60;CSQ=T|synonymous_variant|MODERATE|GENE116|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:425,120:0.220:545
+chr7	3246235	.	T	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE116|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:555,36:0.061:591
+chr7	3913876	.	T	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENE120|ENST0001|protein_coding|YES|0.08|0.08|0.08|	GT:AD:AF:DP	0/1:66,71:0.518:137
+chr7	5227142	.	CC	C	.	weak_evidence	AS_FilterStatus=weak_evidence;MMQ=60,60;CSQ=-|frameshift_variant|MODERATE|GENE125|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:289,84:0.225:373
+chr8	2092682	.	T	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENE130|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:243,178:0.423:421
+chr8	2340366	.	C	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE131|ENST0001|protein_coding|YES|0.004|0.004|0.004|	GT:AD:AF:DP	0/1:85,90:0.514:175
+chr8	2615191	.	C	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|synonymous_variant|MODERATE|GENE132|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:155,62:0.286:217
+chr8	3433752	.	A	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENE136|ENST0001|protein_coding|YES|2e-05|6e-05||0.023	GT:AD:AF:DP	0/1:222,205:0.480:427
+chr8	4001226	.	T	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|synonymous_variant|MODERATE|GENE138|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:300,64:0.176:364
+chr9	5026108	.	C	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENE161|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:170,44:0.206:214
+chr10	2077485	.	T	C	.	strand_bias	AS_FilterStatus=strand_bias;MMQ=60,60;CSQ=C|stop_gained|MODERATE|GENE167|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:243,101:0.294:344
+chr10	2854525	.	T	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|missense_variant|MODERATE|GENE172|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:157,127:0.447:284
+chr10	4548685	.	T	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|missense_variant|MODERATE|GENE180|ENST0001|protein_coding|YES|0.21|0.21|0.21|	GT:AD:AF:DP	0/1:164,175:0.516:339
+chr10	4550458	.	A	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE180|ENST0001|protein_coding|YES|3e-06|1e-05||	GT:AD:AF:DP	0/1:163,168:0.508:331
+chr11	1290035	.	T	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|missense_variant|MODERATE|GENE181|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:229,15:0.061:244
+chr11	2692354	.	C	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|3_prime_UTR_variant|MODERATE|GENE185|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:95,171:0.643:266
+chr11	4083086	.	T	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE191|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:231,105:0.312:336
+chr11	4084200	.	T	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE191|ENST0001|protein_coding|YES|3e-06|1e-05||	GT:AD:AF:DP	0/1:140,146:0.510:286
+chr12	1578265	.	C	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|synonymous_variant|MODERATE|GENE201|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:336,94:0.219:430
+chr12	2064497	.	G	T	.	germline	AS_FilterStatus=germline;MMQ=60,60;CSQ=T|synonymous_variant|MODERATE|GENE203|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:298,97:0.246:395
+chr12	3142111	.	T	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE208|ENST0001|protein_coding|YES|2e-05|6e-05||0.023	GT:AD:AF:DP	0/1:84,90:0.517:174
+chr12	4333567	.	C	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|splice_region_variant&intron_variant|MODERATE|GENE213|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:124,22:0.151:146
+chr12	4648289	.	A	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,34;CSQ=C|missense_variant|MODERATE|GENE215|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:375,151:0.287:526
+chr13	1334328	.	A	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE217|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:385,15:0.037:400
+chr13	2038660	.	C	CG	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|frameshift_variant|MODERATE|GENE220|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:350,167:0.323:517
+chr13	2435838	.	G	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,41;CSQ=T|missense_variant|MODERATE|GENE222|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:236,15:0.060:251
+chr13	5736523	.	T	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENE233|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:277,168:0.378:445
+chr14	2341059	.	A	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,34;CSQ=T|missense_variant|MODERATE|GENE239|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:145,125:0.463:270
+chr14	3116078	.	C	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENE242|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:330,115:0.258:445
+chr14	4737572	.	C	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE248|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:455,38:0.077:493
+chr14	4792412	.	G	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|missense_variant|MODERATE|GENE249|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:392,8:0.020:400
+chr14	5388517	.	G	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|splice_donor_variant|MODERATE|GENE251|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:306,77:0.201:383
+chr14	5775745	.	C	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE252|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:63,16:0.203:79
+chr15	3805230	.	A	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENE263|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:42,10:0.192:52
+chr15	4039339	.	G	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENE265|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:64,16:0.200:80
+chr15	4638285	.	T	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE267|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:392,25:0.060:417
+chr15	4853539	.	G	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENE268|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:240,53:0.181:293
+chr15	5370147	.	G	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|missense_variant|MODERATE|GENE270|ENST0001|protein_coding|YES|0.08|0.08|0.08|	GT:AD:AF:DP	0/1:251,231:0.479:482
+chr16	4282728	.	T	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|missense_variant|MODERATE|GENE282|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:247,195:0.441:442
+chr16	5418277	.	A	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|synonymous_variant|MODERATE|GENE287|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:293,66:0.184:359
+chr17	1846555	.	G	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENE292|ENST0001|protein_coding|YES|3e-06|1e-05||	GT:AD:AF:DP	0/1:257,239:0.482:496
+chr17	2454086	.	G	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENE296|ENST0001|protein_coding|YES|0.004|0.004|0.004|	GT:AD:AF:DP	0/1:268,291:0.521:559
+chr17	4482804	.	A	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENE305|ENST0001|protein_coding|YES|2e-05|6e-05||0.011	GT:AD:AF:DP	0/1:151,141:0.483:292
+chr17	4482958	.	C	G	.	weak_evidence	AS_FilterStatus=weak_evidence;MMQ=60,60;CSQ=G|synonymous_variant|MODERATE|GENE305|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:350,152:0.303:502
+chr18	3798902	.	A	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,46;CSQ=T|missense_variant|MODERATE|GENE317|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:233,200:0.462:433
+chr18	4282159	.	C	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENE319|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:153,69:0.311:222
+chr18	4283680	.	CG	C	.	slippage	AS_FilterStatus=slippage;MMQ=60,60;CSQ=-|frameshift_variant|MODERATE|GENE319|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:259,303:0.539:562
+chr18	4712625	.	C	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENE322|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:391,9:0.022:400
+chr19	1532503	.	G	T	.	germline	AS_FilterStatus=germline;MMQ=60,60;CSQ=T|synonymous_variant|MODERATE|GENE326|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:82,56:0.406:138
+chr19	3037256	.	T	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|splice_region_variant&intron_variant|MODERATE|GENE331|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:96,35:0.267:131
+chr19	3868235	.	A	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|missense_variant|MODERATE|GENE334|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:414,39:0.086:453
+chr19	4550158	.	A	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|stop_gained|MODERATE|GENE337|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:387,137:0.261:524
+chr20	1405905	.	G	A	.	weak_evidence	AS_FilterStatus=weak_evidence;MMQ=60,60;CSQ=A|missense_variant|MODERATE|GENE344|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:455,45:0.090:500
+chr20	3526522	.	A	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=C|3_prime_UTR_variant|MODERATE|GENE354|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:177,181:0.506:358
+chr20	3581293	.	C	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|missense_variant|MODERATE|GENE355|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:428,46:0.097:474
+chr20	4701953	.	G	C	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;COSMIC_SAMPLE_COUNT=180;CSQ=C|missense_variant|MODERATE|GENE360|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:116,50:0.301:166
+chr21	1665863	.	G	A	.	strand_bias	AS_FilterStatus=strand_bias;MMQ=60,60;CSQ=A|missense_variant|MODERATE|GENE365|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:488,41:0.078:529
+chr21	1880125	.	C	T	.	weak_evidence	AS_FilterStatus=weak_evidence;MMQ=60,60;CSQ=T|synonymous_variant|MODERATE|GENE366|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:235,126:0.349:361
+chr21	1892840	.	G	A	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=A|intron_variant|MODERATE|GENE366|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:229,23:0.091:252
+chr22	1303179	.	G	A	.	strand_bias	AS_FilterStatus=strand_bias;MMQ=60,60;CSQ=A|missense_variant|MODERATE|GENE379|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:105,67:0.390:172
+chr22	1303302	.	TCCA	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=-|inframe_deletion|MODERATE|GENE379|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:474,33:0.065:507
+chr22	3581750	.	T	G	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=G|splice_region_variant&intron_variant|MODERATE|GENE389|ENST0001|protein_coding|YES||||	GT:AD:AF:DP	0/1:34,140:0.805:174
+chr22	5205292	.	G	T	.	PASS	AS_FilterStatus=SITE;MMQ=60,60;CSQ=T|missense_variant|MODERATE|GENE396|ENST0001|protein_coding|YES|2e-05|6e-05||0.011	GT:AD:AF:DP	0/1:133,145:0.522:278

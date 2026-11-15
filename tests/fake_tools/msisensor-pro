@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# stand-in for msisensor-pro pro: records arguments, writes a summary to -o
+echo "$*" > "${FAKE_LOG:-/dev/null}"
+while [[ $# -gt 0 ]]; do [[ "$1" == "-o" ]] && o="$2"; shift; done
+printf 'Total_Number_of_Sites\tNumber_of_Unstable_Sites\t%%\n540\t76\t14.07\n' > "$o"
